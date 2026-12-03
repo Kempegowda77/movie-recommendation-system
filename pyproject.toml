@@ -2,7 +2,7 @@
 name = "movie-recommendation-system"
 version = "1.0.0"
 description = "Content-based movie recommender with multi-emotion priority and regional language support."
-requires-python = ">=3.11"
+requires-python = ">=3.12"
 dependencies = [
     "Django==6.0.4",
     "gunicorn==23.0.0",
